@@ -42,9 +42,9 @@ Swipe up on the city name to peek at other cities; let go where you started to s
 <details>
 <summary>what the colours mean</summary>
 
-- **rain**: the sky. Gold is sun, grey is cloud, navy is rain, dark is night. Longer marks mean more rain, wider marks a higher chance, dots are snow. A corner glyph is a hazard.
-- **temp**: how it feels, in eight fixed bands from bitter (under −8°) to very hot (32°+). An icy edge marks frost.
-- **wind**: grey is calm, teal a breeze, green fresh, gold strong, red a gale. The arrow points where it blows.
+- **rain**: the sky. <img src="screenshots/swatches/rain-sun.svg" width="20" height="12" alt=""> gold is sun, <img src="screenshots/swatches/rain-cloud.svg" width="20" height="12" alt=""> grey is cloud, <img src="screenshots/swatches/rain-rain.svg" width="20" height="12" alt=""> navy is rain, <img src="screenshots/swatches/rain-night.svg" width="20" height="12" alt=""> dark is night. Longer marks mean more rain, wider marks a higher chance, dots are snow. A corner glyph is a hazard.
+- **temp**: how it feels, in eight fixed bands from bitter (under −8°) to very hot (32°+): <img src="screenshots/swatches/temp-bitter.svg" width="20" height="12" alt="bitter swatch"><img src="screenshots/swatches/temp-freezing.svg" width="20" height="12" alt="freezing swatch"><img src="screenshots/swatches/temp-cold.svg" width="20" height="12" alt="cold swatch"><img src="screenshots/swatches/temp-cool.svg" width="20" height="12" alt="cool swatch"><img src="screenshots/swatches/temp-comfort.svg" width="20" height="12" alt="comfortable swatch"><img src="screenshots/swatches/temp-warm.svg" width="20" height="12" alt="warm swatch"><img src="screenshots/swatches/temp-hot.svg" width="20" height="12" alt="hot swatch"><img src="screenshots/swatches/temp-veryhot.svg" width="20" height="12" alt="very hot swatch">. An icy edge marks frost.
+- **wind**: <img src="screenshots/swatches/wind-calm.svg" width="20" height="12" alt=""> grey is calm, <img src="screenshots/swatches/wind-breeze.svg" width="20" height="12" alt=""> teal a breeze, <img src="screenshots/swatches/wind-fresh.svg" width="20" height="12" alt=""> green fresh, <img src="screenshots/swatches/wind-strong.svg" width="20" height="12" alt=""> gold strong, <img src="screenshots/swatches/wind-gale.svg" width="20" height="12" alt=""> red a gale. The arrow points where it blows.
 
 The full key is in the app under ⚙ → How to read this.
 
