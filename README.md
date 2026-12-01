@@ -6,6 +6,10 @@
 
 <p align="center"><img src="screenshots/demo.gif" width="300" alt="Maybe Rain on a phone: a week of hourly blocks for New Orleans with sun, overcast, fog and rain falling in several spells, then switching to the temperature and wind views"></p>
 
+## why
+
+Maybe Rain was inspired by surveying and drone work, where you need to plan your week around the weather and know which hours are clear enough to schedule flights.
+
 ## the idea
 
 Maybe Rain shows a full week of hour-by-hour conditions on a single screen, no interaction needed. Open it, glance, done.
