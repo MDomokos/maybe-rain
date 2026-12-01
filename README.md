@@ -2,9 +2,9 @@
 
 <h1 align="center">Maybe Rain?</h1>
 
-A weather PWA that answers one question at a glance: will it rain, and when?
+<p align="center">A weather PWA that answers one question at a glance: will it rain, and when?</p>
 
-<img src="screenshots/demo.gif" width="300" alt="Maybe Rain on a phone: a week of hourly blocks for New Orleans with sun, overcast, fog and rain falling in several spells, then switching to the temperature and wind views">
+<p align="center"><img src="screenshots/demo.gif" width="300" alt="Maybe Rain on a phone: a week of hourly blocks for New Orleans with sun, overcast, fog and rain falling in several spells, then switching to the temperature and wind views"></p>
 
 ## the idea
 
