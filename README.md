@@ -30,7 +30,7 @@ Days run across, hours 06:00–21:00 down. The colour changes hour by hour, so y
 
 | Denver, mid-June | Denver, early January | Wellington, mid-April |
 |---|---|---|
-| <img src="screenshots/denver-summer.png" alt="Temp view of a June week in Denver: comfortable pale mornings warming to orange and red afternoons, with UV and heat glyphs at midday"> | <img src="screenshots/denver-winter.png" alt="Temp view of a January week in Denver: freezing blue mornings with solid icy edges below 0° and dashed frost edges at 0–2°, easing to cool and comfortable afternoons"> | <img src="screenshots/wellington-wind.png" alt="Wind view of an April week in Wellington: calm grey hours, teal breezes, green fresh wind and gold strong wind, with arrows showing which way it blows"> |
+| <img src="screenshots/denver-summer.png" width="250" alt="Temp view of a June week in Denver: comfortable pale mornings warming to orange and red afternoons, with UV and heat glyphs at midday"> | <img src="screenshots/denver-winter.png" width="250" alt="Temp view of a January week in Denver: freezing blue mornings with solid icy edges below 0° and dashed frost edges at 0–2°, easing to cool and comfortable afternoons"> | <img src="screenshots/wellington-wind.png" width="250" alt="Wind view of an April week in Wellington: calm grey hours, teal breezes, green fresh wind and gold strong wind, with arrows showing which way it blows"> |
 | summer heat | winter frost | calm to strong wind |
 
 Past weeks, drawn from Open-Meteo's archived forecasts.
