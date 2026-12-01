@@ -79,7 +79,7 @@ function einkPatch(rel, text) {
 // Directories walk() never descends into. The variant dirs and shared/ are
 // here because they are built explicitly below, not swept up as root assets.
 const SKIP_DIRS = new Set([
-  '.git', '.github', 'node_modules', 'dist', 'research', 'archive', 'scripts',
+  '.git', '.github', 'node_modules', 'dist', 'research', 'archive', 'scripts', 'screenshots',
   'shared', 'eink', ...VARIANTS.map(v => v.dir),
 ]);
 // Files we never publish (tooling + local-only working docs + junk).
